@@ -1,10 +1,11 @@
-# Hi there, I'm Chandru K 👋  
+## Hi, I'm Chandru 👋
+DevOps Engineer (4.5 yrs) moving into **AI deployment / Forward Deployed Engineering**:
+I build AI systems and run them in production.
 
-🚀 **Cloud & DevOps Engineer | Open Source Contributor**  
+- ☁️ **Cloud & Platform:** AWS, Azure, EKS, AKS, Terraform, Argo CD (GitOps), Helm, GitHub Actions, Azure DevOps
+- 🤖 **Currently building:** Python backends (FastAPI), LLM apps, RAG, AI agents, MCP
+- 🎤 **Speaker:** Azure Developer Community, Tamil Nadu
+- 📜 **Certified:** AWS & Azure
+- 📈 Follow my DevOps → FDE journey in [fde-journey](https://github.com/Chandruthelinesmasher/fde-journey)
 
-💻 Passionate about building scalable cloud solutions and automating workflows.  
-☁️ **Certified:** AWS & Azure | Cloud | DevOps | Security  
-🔧 **Tech Stack:** Serverless, Kubernetes, Ansible, Terraform, CI/CD  
-📖 **Currently Learning:** Go & Kubernetes **  
-🎤 **Speaker:** Azure Developer Community Tamil Nadu  
-📢 **Sharing insights on:** [LinkedIn]([your-link-here](https://www.linkedin.com/in/chandru-k-cloud-20-conqueror03/))  
+📫 LinkedIn: (https://www.linkedin.com/in/chandru-k-cloud-20-conqueror03/)
