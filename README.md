@@ -1,5 +1,5 @@
 ## Hi, I'm Chandru 👋
-DevOps Engineer (4.5 yrs) moving into **AI deployment / Forward Deployed Engineering**:
+DevOps Engineer → AI Deployment / FDE | AWS · Azure · Kubernetes · Python · LLMs
 I build AI systems and run them in production.
 
 - ☁️ **Cloud & Platform:** AWS, Azure, EKS, AKS, Terraform, Argo CD (GitOps), Helm, GitHub Actions, Azure DevOps
