@@ -1,9 +1,10 @@
 ## Hi, I'm Chandru 👋
-DevOps Engineer → AI Deployment / FDE | AWS · Azure · Kubernetes · Python · LLMs
-I build AI systems and run them in production.
+
+DevOps Engineer (4.5 yrs) moving into **AI deployment / Forward Deployed Engineering**. I run cloud platforms in production, and I'm now building AI applications on top of that experience.
 
 - ☁️ **Cloud & Platform:** AWS, Azure, EKS, AKS, Terraform, Argo CD (GitOps), Helm, GitHub Actions, Azure DevOps
-- 🤖 **Currently building:** Python backends (FastAPI), LLM apps, RAG, AI agents, MCP
+- 🤖 **Currently building:** Python backends (FastAPI)
+- 🎯 **Next:** LLM apps, RAG, AI agents, MCP
 - 🎤 **Speaker:** Azure Developer Community, Tamil Nadu
 - 📜 **Certified:** AWS & Azure
 - 📈 Follow my DevOps → FDE journey in [fde-journey](https://github.com/Chandruthelinesmasher/fde-journey)
