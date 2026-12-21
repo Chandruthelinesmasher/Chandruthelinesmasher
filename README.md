@@ -8,4 +8,4 @@ I build AI systems and run them in production.
 - 📜 **Certified:** AWS & Azure
 - 📈 Follow my DevOps → FDE journey in [fde-journey](https://github.com/Chandruthelinesmasher/fde-journey)
 
-📫 LinkedIn: (https://www.linkedin.com/in/chandru-k-cloud-20-conqueror03/)
+📫 [LinkedIn](https://www.linkedin.com/in/chandru-k-cloud-20-conqueror03/)
